@@ -4,6 +4,8 @@
     </td>
  </tr>
  </table>
+
+Chinese version: [quick_start_for_edge.zh.md](./quick_start_for_edge.zh.md)
  
 ## Setting Up the Host
 Follow [Setting Up the Host](../../../setup/mpsoc#step1-setup-cross-compiler) to set up the host automatically for edge.   

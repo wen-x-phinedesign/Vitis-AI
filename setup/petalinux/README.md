@@ -5,6 +5,8 @@
  </tr>
  </table>
 
+Chinese version: [README.zh.md](./README.zh.md)
+
 # Introduction
 There are two ways to install the `Vitis AI` libraries, as shown below. 
 * To rebuild the system by configuring PetaLinux. (Build-Time)
