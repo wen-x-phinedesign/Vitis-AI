@@ -1,0 +1,30 @@
+# Vitis / v++ 链接与中间产物（由 make / v++ / Vivado 生成，勿入库）
+binary_container_*/
+_x/
+*.xo
+*.xclbin
+*.xclbin.*
+*.xo.link_summary
+*.xclbin.link_summary
+
+# 远程 IP 缓存（体积大、可重建）
+**/ip_cache/
+
+# Vivado 批处理与 v++ 日志
+vivado*.jou
+vivado*.log
+*.backup.jou
+*.backup.log
+xcd.log
+xrc.log
+v++*.log
+
+# v++ 根据命令行生成的示例配置（可迁移到 prj_config）
+sample_link.ini
+sample_*.ini
+
+# 按 DEVICE 生成的内核打包目录与临时 Vivado 工程
+packaged_kernel_*/
+tmp_kernel_pack_*/
+
+.Xil/

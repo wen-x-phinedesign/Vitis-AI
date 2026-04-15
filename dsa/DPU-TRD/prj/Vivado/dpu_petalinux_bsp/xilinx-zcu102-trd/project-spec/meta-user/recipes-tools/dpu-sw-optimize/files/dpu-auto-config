@@ -1,0 +1,10 @@
+#!/bin/bash
+### BEGIN INFO
+# To start Qos and irps5401 
+### EBD INFO
+
+( cd /home/root/dpu_sw_optimize/zynqmp/;
+if [ -x zynqmp_dpu_optimize.sh ]; then
+	./zynqmp_dpu_optimize.sh
+fi )
+

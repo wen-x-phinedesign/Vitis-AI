@@ -1,0 +1,17 @@
+*/*/config.old
+*/*/rootfs_config.old
+build/
+images/linux/
+pre-built/linux/
+.petalinux/*
+.petalinux/metadata
+*.o
+*.jou
+*.log
+/components/plnx_workspace
+/components/yocto
+
+# 大型硬件/预置包（由 Vivado 导出或随 BSP 提供，可不入库）
+project-spec/hw-description/*.bit
+project-spec/hw-description/system.xsa
+project-spec/meta-user/recipes-apps/resnet50/files/app.tar.gz

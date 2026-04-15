@@ -1,0 +1,2 @@
+# BSP 由 download_bsp.sh 拉取，体积大，勿入库
+*.bsp
