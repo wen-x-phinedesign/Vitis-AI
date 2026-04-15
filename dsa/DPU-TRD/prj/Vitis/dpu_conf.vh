@@ -23,7 +23,7 @@
 // | `define B4096                 
 // |------------------------------------------------------|
 
-`define B4096 
+`define B800
 
 // |------------------------------------------------------|
 // | If the FPGA has Uram. You can define URAM_EN parameter               
@@ -89,7 +89,7 @@
 // | Disable : `define CHANNEL_AUGMENTATION_DISABLE                
 // |------------------------------------------------------|
 
-`define CHANNEL_AUGMENTATION_ENABLE
+`define CHANNEL_AUGMENTATION_DISABLE
 
 // |------------------------------------------------------|
 // | DepthWiseConv Configuration

@@ -32,7 +32,7 @@ sp=DPUCZDX8G_2.M_AXI_HP0:HP2
 sp=DPUCZDX8G_2.M_AXI_HP2:HP3
 
 
-nk=DPUCZDX8G:2
+nk=DPUCZDX8G:1
 
 [advanced]
 misc=:solution_name=link
